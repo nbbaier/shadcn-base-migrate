@@ -1,0 +1,36 @@
+{
+  "$schema": "./data-attributes.schema.json",
+  "description": "Maps Radix UI data attribute selectors to Base UI equivalents",
+  "selectors": {
+    "css": {
+      "[data-state=\"open\"]": "[data-open]",
+      "[data-state=\"closed\"]": ":not([data-open])",
+      "[data-state=\"active\"]": "[data-active]",
+      "[data-state=\"inactive\"]": ":not([data-active])",
+      "[data-state=\"checked\"]": "[data-checked]",
+      "[data-state=\"unchecked\"]": ":not([data-checked])",
+      "[data-state=\"indeterminate\"]": "[data-indeterminate]",
+      "[data-state=\"on\"]": "[data-pressed]",
+      "[data-state=\"off\"]": ":not([data-pressed])",
+      "[data-state=\"delayed-open\"]": "[data-open]",
+      "[data-state=\"instant-open\"]": "[data-open]",
+      "[data-disabled]": "[data-disabled]",
+      "[data-highlighted]": "[data-highlighted]",
+      "[data-orientation=\"horizontal\"]": "[data-orientation=\"horizontal\"]",
+      "[data-orientation=\"vertical\"]": "[data-orientation=\"vertical\"]"
+    },
+    "tailwind": {
+      "data-[state=open]": "data-[open]",
+      "data-[state=closed]": "data-[closed]",
+      "data-[state=active]": "data-[active]",
+      "data-[state=inactive]": "data-[inactive]",
+      "data-[state=checked]": "data-[checked]",
+      "data-[state=unchecked]": "data-[unchecked]",
+      "data-[state=indeterminate]": "data-[indeterminate]",
+      "data-[state=on]": "data-[pressed]",
+      "data-[state=off]": "data-[off]",
+      "data-[state=delayed-open]": "data-[open]",
+      "data-[state=instant-open]": "data-[open]"
+    }
+  }
+}
