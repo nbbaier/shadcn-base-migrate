@@ -1,0 +1,88 @@
+{
+  "$schema": "./props.schema.json",
+  "description": "Maps Radix UI props to Base UI equivalents per component",
+  "global": {
+    "asChild": {
+      "action": "transform",
+      "description": "Replaced by render prop pattern in Base UI",
+      "transform": "asChild-to-render"
+    }
+  },
+  "components": {
+    "checkbox": {
+      "checked": {
+        "action": "transform",
+        "description": "Radix uses checked: boolean | 'indeterminate', Base UI separates these",
+        "transform": "checkbox-checked"
+      }
+    },
+    "select": {
+      "value": {
+        "action": "transform",
+        "description": "Base UI Select value is always an array",
+        "transform": "select-value-to-array"
+      },
+      "onValueChange": {
+        "action": "rename",
+        "newName": "onValueChange",
+        "description": "Callback signature may differ"
+      }
+    },
+    "slider": {
+      "value": {
+        "action": "note",
+        "description": "Base UI Slider value is always an array"
+      }
+    },
+    "popover": {
+      "align": {
+        "action": "rename",
+        "newName": "alignment"
+      },
+      "side": {
+        "action": "rename",
+        "newName": "side"
+      },
+      "sideOffset": {
+        "action": "rename",
+        "newName": "sideOffset"
+      }
+    },
+    "tooltip": {
+      "align": {
+        "action": "rename",
+        "newName": "alignment"
+      },
+      "side": {
+        "action": "rename",
+        "newName": "side"
+      },
+      "delayDuration": {
+        "action": "rename",
+        "newName": "delay"
+      }
+    },
+    "dropdown-menu": {
+      "align": {
+        "action": "rename",
+        "newName": "alignment"
+      },
+      "side": {
+        "action": "rename",
+        "newName": "side"
+      }
+    },
+    "tabs": {
+      "defaultValue": {
+        "action": "rename",
+        "newName": "defaultValue"
+      }
+    },
+    "accordion": {
+      "type": {
+        "action": "note",
+        "description": "Base UI Accordion does not use type='single'|'multiple' - use multiple boolean prop instead"
+      }
+    }
+  }
+}

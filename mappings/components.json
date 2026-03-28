@@ -1,0 +1,247 @@
+{
+  "$schema": "./components.schema.json",
+  "description": "Maps Radix UI component names to Base UI equivalents in shadcn/ui",
+  "components": {
+    "accordion": {
+      "radix": "@radix-ui/react-accordion",
+      "baseui": "@base-ui-components/react/accordion",
+      "subComponents": {
+        "AccordionRoot": "Accordion.Root",
+        "AccordionItem": "Accordion.Item",
+        "AccordionTrigger": "Accordion.Trigger",
+        "AccordionContent": "Accordion.Panel"
+      }
+    },
+    "alert-dialog": {
+      "radix": "@radix-ui/react-alert-dialog",
+      "baseui": "@base-ui-components/react/alert-dialog",
+      "subComponents": {
+        "AlertDialogRoot": "AlertDialog.Root",
+        "AlertDialogTrigger": "AlertDialog.Trigger",
+        "AlertDialogContent": "AlertDialog.Popup",
+        "AlertDialogOverlay": "AlertDialog.Backdrop",
+        "AlertDialogTitle": "AlertDialog.Title",
+        "AlertDialogDescription": "AlertDialog.Description",
+        "AlertDialogAction": "AlertDialog.Close",
+        "AlertDialogCancel": "AlertDialog.Close"
+      }
+    },
+    "checkbox": {
+      "radix": "@radix-ui/react-checkbox",
+      "baseui": "@base-ui-components/react/checkbox",
+      "subComponents": {
+        "CheckboxRoot": "Checkbox.Root",
+        "CheckboxIndicator": "Checkbox.Indicator"
+      }
+    },
+    "collapsible": {
+      "radix": "@radix-ui/react-collapsible",
+      "baseui": "@base-ui-components/react/collapsible",
+      "subComponents": {
+        "CollapsibleRoot": "Collapsible.Root",
+        "CollapsibleTrigger": "Collapsible.Trigger",
+        "CollapsibleContent": "Collapsible.Panel"
+      }
+    },
+    "context-menu": {
+      "radix": "@radix-ui/react-context-menu",
+      "baseui": "@base-ui-components/react/menu",
+      "subComponents": {
+        "ContextMenuRoot": "Menu.Root",
+        "ContextMenuTrigger": "Menu.Trigger",
+        "ContextMenuContent": "Menu.Popup",
+        "ContextMenuItem": "Menu.Item",
+        "ContextMenuSeparator": "Menu.Separator",
+        "ContextMenuSub": "Menu.Root",
+        "ContextMenuSubTrigger": "Menu.SubmenuTrigger",
+        "ContextMenuSubContent": "Menu.Popup"
+      }
+    },
+    "dialog": {
+      "radix": "@radix-ui/react-dialog",
+      "baseui": "@base-ui-components/react/dialog",
+      "subComponents": {
+        "DialogRoot": "Dialog.Root",
+        "DialogTrigger": "Dialog.Trigger",
+        "DialogContent": "Dialog.Popup",
+        "DialogOverlay": "Dialog.Backdrop",
+        "DialogTitle": "Dialog.Title",
+        "DialogDescription": "Dialog.Description",
+        "DialogClose": "Dialog.Close"
+      }
+    },
+    "dropdown-menu": {
+      "radix": "@radix-ui/react-dropdown-menu",
+      "baseui": "@base-ui-components/react/menu",
+      "subComponents": {
+        "DropdownMenuRoot": "Menu.Root",
+        "DropdownMenuTrigger": "Menu.Trigger",
+        "DropdownMenuContent": "Menu.Popup",
+        "DropdownMenuItem": "Menu.Item",
+        "DropdownMenuSeparator": "Menu.Separator",
+        "DropdownMenuSub": "Menu.Root",
+        "DropdownMenuSubTrigger": "Menu.SubmenuTrigger",
+        "DropdownMenuSubContent": "Menu.Popup",
+        "DropdownMenuCheckboxItem": "Menu.CheckboxItem",
+        "DropdownMenuRadioGroup": "Menu.RadioGroup",
+        "DropdownMenuRadioItem": "Menu.RadioItem",
+        "DropdownMenuItemIndicator": "Menu.ItemIndicator"
+      }
+    },
+    "hover-card": {
+      "radix": "@radix-ui/react-hover-card",
+      "baseui": "@base-ui-components/react/preview-card",
+      "subComponents": {
+        "HoverCardRoot": "PreviewCard.Root",
+        "HoverCardTrigger": "PreviewCard.Trigger",
+        "HoverCardContent": "PreviewCard.Popup"
+      }
+    },
+    "label": {
+      "radix": "@radix-ui/react-label",
+      "baseui": "@base-ui-components/react/field",
+      "subComponents": {
+        "LabelRoot": "Field.Label"
+      }
+    },
+    "menubar": {
+      "radix": "@radix-ui/react-menubar",
+      "baseui": "@base-ui-components/react/menu",
+      "subComponents": {
+        "MenubarRoot": "Menu.Root",
+        "MenubarTrigger": "Menu.Trigger",
+        "MenubarContent": "Menu.Popup",
+        "MenubarItem": "Menu.Item",
+        "MenubarSeparator": "Menu.Separator"
+      }
+    },
+    "navigation-menu": {
+      "radix": "@radix-ui/react-navigation-menu",
+      "baseui": "@base-ui-components/react/navigation-menu",
+      "subComponents": {
+        "NavigationMenuRoot": "NavigationMenu.Root",
+        "NavigationMenuList": "NavigationMenu.List",
+        "NavigationMenuItem": "NavigationMenu.Item",
+        "NavigationMenuTrigger": "NavigationMenu.Trigger",
+        "NavigationMenuContent": "NavigationMenu.Content",
+        "NavigationMenuLink": "NavigationMenu.Link"
+      }
+    },
+    "popover": {
+      "radix": "@radix-ui/react-popover",
+      "baseui": "@base-ui-components/react/popover",
+      "subComponents": {
+        "PopoverRoot": "Popover.Root",
+        "PopoverTrigger": "Popover.Trigger",
+        "PopoverContent": "Popover.Popup",
+        "PopoverAnchor": "Popover.Anchor"
+      }
+    },
+    "progress": {
+      "radix": "@radix-ui/react-progress",
+      "baseui": "@base-ui-components/react/progress",
+      "subComponents": {
+        "ProgressRoot": "Progress.Root",
+        "ProgressIndicator": "Progress.Track"
+      }
+    },
+    "radio-group": {
+      "radix": "@radix-ui/react-radio-group",
+      "baseui": "@base-ui-components/react/radio-group",
+      "subComponents": {
+        "RadioGroupRoot": "RadioGroup.Root",
+        "RadioGroupItem": "RadioGroup.Item",
+        "RadioGroupIndicator": "RadioGroup.Indicator"
+      }
+    },
+    "scroll-area": {
+      "radix": "@radix-ui/react-scroll-area",
+      "baseui": "@base-ui-components/react/scroll-area",
+      "subComponents": {
+        "ScrollAreaRoot": "ScrollArea.Root",
+        "ScrollAreaViewport": "ScrollArea.Viewport",
+        "ScrollAreaScrollbar": "ScrollArea.Scrollbar",
+        "ScrollAreaThumb": "ScrollArea.Thumb"
+      }
+    },
+    "select": {
+      "radix": "@radix-ui/react-select",
+      "baseui": "@base-ui-components/react/select",
+      "subComponents": {
+        "SelectRoot": "Select.Root",
+        "SelectTrigger": "Select.Trigger",
+        "SelectContent": "Select.Popup",
+        "SelectItem": "Select.Item",
+        "SelectValue": "Select.Value",
+        "SelectGroup": "Select.Group",
+        "SelectLabel": "Select.GroupLabel",
+        "SelectSeparator": "Select.Separator"
+      }
+    },
+    "separator": {
+      "radix": "@radix-ui/react-separator",
+      "baseui": "@base-ui-components/react/separator",
+      "subComponents": {
+        "SeparatorRoot": "Separator.Root"
+      }
+    },
+    "slider": {
+      "radix": "@radix-ui/react-slider",
+      "baseui": "@base-ui-components/react/slider",
+      "subComponents": {
+        "SliderRoot": "Slider.Root",
+        "SliderTrack": "Slider.Track",
+        "SliderRange": "Slider.Track",
+        "SliderThumb": "Slider.Thumb"
+      }
+    },
+    "switch": {
+      "radix": "@radix-ui/react-switch",
+      "baseui": "@base-ui-components/react/switch",
+      "subComponents": {
+        "SwitchRoot": "Switch.Root",
+        "SwitchThumb": "Switch.Thumb"
+      }
+    },
+    "tabs": {
+      "radix": "@radix-ui/react-tabs",
+      "baseui": "@base-ui-components/react/tabs",
+      "subComponents": {
+        "TabsRoot": "Tabs.Root",
+        "TabsList": "Tabs.List",
+        "TabsTrigger": "Tabs.Tab",
+        "TabsContent": "Tabs.Panel"
+      }
+    },
+    "toast": {
+      "radix": "@radix-ui/react-toast",
+      "baseui": "@base-ui-components/react/toast",
+      "note": "Toast API differs significantly between Radix and Base UI"
+    },
+    "toggle": {
+      "radix": "@radix-ui/react-toggle",
+      "baseui": "@base-ui-components/react/toggle",
+      "subComponents": {
+        "ToggleRoot": "Toggle.Root"
+      }
+    },
+    "toggle-group": {
+      "radix": "@radix-ui/react-toggle-group",
+      "baseui": "@base-ui-components/react/toggle-group",
+      "subComponents": {
+        "ToggleGroupRoot": "ToggleGroup.Root",
+        "ToggleGroupItem": "ToggleGroup.Item"
+      }
+    },
+    "tooltip": {
+      "radix": "@radix-ui/react-tooltip",
+      "baseui": "@base-ui-components/react/tooltip",
+      "subComponents": {
+        "TooltipProvider": null,
+        "TooltipRoot": "Tooltip.Root",
+        "TooltipTrigger": "Tooltip.Trigger",
+        "TooltipContent": "Tooltip.Popup"
+      }
+    }
+  }
+}
